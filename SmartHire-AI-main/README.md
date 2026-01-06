@@ -1,0 +1,1 @@
+This is for our Final Project It's an AI website that analyze your resume for the job that you want to apply for 
